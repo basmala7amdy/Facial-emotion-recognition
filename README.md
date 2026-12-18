@@ -126,11 +126,3 @@ streamlit run app.py
 ## 👨‍💻 About
 
 This project was built for learning and experimenting with deep learning on facial emotion recognition.
-
----
-
-If you want, I can next:
-
-* make it **GitHub professional (badges + screenshots + demo GIF)**
-* or write a **project report (PDF style for submission)**
-* or improve your model to reach higher accuracy (this dataset can be tricky)
