@@ -1,7 +1,3 @@
-Here’s a more natural, human-written **README.md** (less formal, more like a real developer wrote it):
-
----
-
 # 😊 Facial Emotion Recognition
 
 This is a simple deep learning project that detects human facial emotions from images.
