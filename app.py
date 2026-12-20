@@ -83,7 +83,7 @@ st.markdown("""
 
 st.markdown('<div class="main-title">😊 Facial Emotion Recognition</div>', unsafe_allow_html=True)
 st.markdown(
-    '<div class="subtitle">CNN + Transformer Hybrid Model | FER2013 Dataset</div>',
+    '<div class="subtitle">CNN Model | FER2013 Dataset</div>',
     unsafe_allow_html=True
 )
 
